@@ -19,5 +19,9 @@
         "postcss": "^8.4.6",
         "postcss-import": "^14.0.2",
         "tailwindcss": "^3.0.18"
+    },
+    "overrides": {
+        "websocket-driver": "^0.8.3",
+        "node-forge": "^1.4.4"
     }
 }
